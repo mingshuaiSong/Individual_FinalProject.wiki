@@ -9,5 +9,7 @@ Welcome to the Individual_FinalProject wiki!
 * Jumper wires
 * 6 1.5V battery
 # Reference Circuit:
+<img width="694" alt="circuit_reference" src="https://user-images.githubusercontent.com/64703975/168390498-864c21b0-6c62-44f8-a01f-1322b4b7441b.png">
+
 # Demo Video:
 * https://youtu.be/WsW6AzXamjA
